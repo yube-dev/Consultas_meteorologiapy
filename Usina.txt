@@ -1,0 +1,10 @@
+fecha               : 2025-08-20T20:10:00-0300
+temperatura_aire    : 15.7[°C]
+humedad_relativa    : 87[%]
+presion_qfe         : 986.7
+presion_qnh         : 1014.4
+precipitacion       : 0[mm]
+direccion_viento    : 172[°]
+velocidad_viento    : 0.7[m/s]
+indice_uv           : None
+radiacion           : -1.1
